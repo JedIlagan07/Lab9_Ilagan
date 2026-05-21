@@ -1,0 +1,4 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,feels_like
+2026-05-18 22:47:52,Manila,2026-05-18,31,27,34,Partly Cloudy ,5,71,1009,10,32
+2026-05-18 22:47:52,Manila,2026-05-19,31,27,33,Partly Cloudy ,11,81,1010,10,31
+2026-05-18 22:47:52,Manila,2026-05-20,31,27,34,Patchy rain nearby,8,79,1009,9,32
